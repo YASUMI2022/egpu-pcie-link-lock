@@ -1,6 +1,6 @@
 # 绿联 DXP480T Plus 外接 RTX 5090 Laptop：雷电掉卡与重启排查
 
-[English](README.md) · [测试环境](docs/TESTED.md) · [排查记录（英文）](docs/INVESTIGATION.md)
+[English](README.md) · [日本語](README.ja.md) · [测试环境](docs/TESTED.md) · [排查记录（英文）](docs/INVESTIGATION.md)
 
 绿联 NAS 通过雷电线连接 FEVM FNGT5 PRO 外置显卡整机，里面搭载 NVIDIA RTX 5090 Laptop GPU（下文简称 5090M）。FEVM FNGT5 PRO 是整机系列及系统枚举的雷电设备名，5090M 是 NVIDIA 芯片型号。[FEVM 产品资料](https://www.fevm.store/products/fngt5-pro/)
 

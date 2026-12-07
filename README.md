@@ -4,7 +4,7 @@ A field-tested workaround for a Thunderbolt eGPU that appears in `nvidia-smi` an
 
 The UGREEN DXP480T Plus is the host NAS. **FEVM FNGT5 PRO** is the external graphics unit's product family and its name in the NAS Thunderbolt device list. The tested unit contains an **NVIDIA GeForce RTX 5090 Laptop GPU (24 GB)**, as identified by the NVIDIA driver. [FEVM product listing](https://www.fevm.store/products/fngt5-pro/)
 
-[Deployment and rollback](docs/DEPLOYMENT.md) · [Tested setup](docs/TESTED.md) · [Investigation](docs/INVESTIGATION.md) · [中文说明](README.zh-CN.md)
+[Deployment and rollback](docs/DEPLOYMENT.md) · [Tested setup](docs/TESTED.md) · [Investigation](docs/INVESTIGATION.md) · [中文说明](README.zh-CN.md) · [日本語](README.ja.md)
 
 The host-specific deployment passed host CUDA, Docker CUDA and reboot tests on one NAS. The portable scripts in this repository were exercised on that NAS in read-only diagnosis and dry-run modes. The portable install and uninstall paths remain experimental.
 
