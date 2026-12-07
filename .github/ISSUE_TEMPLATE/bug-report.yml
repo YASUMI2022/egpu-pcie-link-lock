@@ -1,0 +1,18 @@
+name: Bug report
+description: The scripts did something wrong (wrong device, error message, install problem).
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened and what you expected" }
+    validations: { required: true }
+  - type: textarea
+    id: dryrun
+    attributes:
+      label: "Output of: sudo ./egpu-link-lock.sh --dry-run"
+      render: text
+  - type: textarea
+    id: diag
+    attributes:
+      label: "Output of: sudo ./egpu-diagnose.sh"
+      render: markdown

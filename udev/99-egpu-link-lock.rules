@@ -1,0 +1,3 @@
+# Re-apply egpu-link-lock whenever the nvidia driver (re)binds an NVIDIA PCI function,
+# for example after a GPU reset or an enclosure re-enumeration.
+ACTION=="bind", SUBSYSTEM=="pci", DRIVER=="nvidia", ATTR{vendor}=="0x10de", RUN+="/usr/local/sbin/egpu-link-lock.sh --wait 5"

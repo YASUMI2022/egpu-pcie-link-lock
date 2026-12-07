@@ -1,0 +1,60 @@
+name: Test report
+description: Tell us how egpu-link-lock behaved on your setup (positive or negative).
+title: "[test] <enclosure> + <GPU> on <host>"
+labels: ["test-report"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Reports from other setups are what this project needs most. Check the pasted outputs for anything private before submitting."
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - "✅ fixed the problem"
+        - "🟡 partly helped"
+        - "❌ no change"
+        - "⚠️ made it worse"
+        - "➖ my setup never had the problem"
+    validations: { required: true }
+  - type: input
+    id: host
+    attributes: { label: "Host (vendor, model, CPU / Thunderbolt or USB4 controller)", placeholder: "e.g. Framework 13, AMD Ryzen 7 7840U, USB4" }
+    validations: { required: true }
+  - type: dropdown
+    id: link
+    attributes:
+      label: Connection
+      options: ["Thunderbolt 3", "Thunderbolt 4", "Thunderbolt 5", "USB4", "OCuLink", "other"]
+    validations: { required: true }
+  - type: input
+    id: enclosure
+    attributes: { label: "Enclosure / dock (model, bridge chip, firmware)", placeholder: "e.g. FEVM FNGT5 PRO, JHL9480 Barlow Ridge, NVM 68.81" }
+    validations: { required: true }
+  - type: input
+    id: gpu
+    attributes: { label: "GPU (model, VRAM, laptop or desktop)" }
+    validations: { required: true }
+  - type: input
+    id: software
+    attributes: { label: "OS, kernel, NVIDIA driver (open or proprietary module)", placeholder: "e.g. Ubuntu 24.04, 6.11, 595.91.07 open" }
+    validations: { required: true }
+  - type: textarea
+    id: before
+    attributes: { label: "Symptoms before (Xid numbers, freeze, when it happens)" }
+  - type: textarea
+    id: after
+    attributes: { label: "Behavior after (workload, duration, link speed after boot)" }
+  - type: textarea
+    id: diag_before
+    attributes:
+      label: "egpu-diagnose.sh output before installing"
+      render: markdown
+  - type: textarea
+    id: diag_after
+    attributes:
+      label: "egpu-diagnose.sh output after reboot"
+      render: markdown
+  - type: textarea
+    id: notes
+    attributes: { label: "Other settings or notes (kernel parameters, BIOS options, power supply)" }
